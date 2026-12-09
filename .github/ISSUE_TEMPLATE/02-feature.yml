@@ -1,0 +1,29 @@
+name: Propor melhoria de analytics
+description: Proponha melhoria no SDK, API, métricas ou painel.
+title: "[FEATURE] "
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente
+      options: [SDK JavaScript, API, Modelo de eventos, Dashboard, Métricas, Integrações, Privacidade e retenção, Outra]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Necessidade e cenário
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta e critérios de aceite
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Impacto em privacidade, minimização e retenção
+    validations:
+      required: true
