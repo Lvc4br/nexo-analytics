@@ -1,0 +1,30 @@
+name: Reportar falha no Nexo Analytics
+description: Relate problemas no SDK, API, ingestão, autenticação ou dashboard.
+title: "[BUG] "
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente
+      options: [Tracker SDK, API FastAPI, Ingestão de eventos, Autenticação, Dashboard React, Banco de dados, Privacidade/LGPD, Integração Vercel, Outra]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Cenário e passos para reproduzir
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado e observado
+    validations:
+      required: true
+  - type: textarea
+    id: event
+    attributes:
+      label: Exemplo de evento anonimizado
+      description: Remova identificadores, IPs, tokens, URLs privadas e qualquer dado pessoal.
+    validations:
+      required: false
